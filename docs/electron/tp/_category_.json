@@ -1,0 +1,8 @@
+{
+  "label": "TP Articles",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "Client desktop Electron pour l'API Article"
+  }
+}
